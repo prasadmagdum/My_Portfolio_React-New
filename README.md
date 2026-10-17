@@ -12,4 +12,4 @@ Hosting: GitHub Pages /Netlify
 Link : https://prasad-magdum-1166.netlify.app/
 
 
-![image](https://github.com/prasadmagdum/My_Portfolio_React-New/blob/0222a9866cac7cc8e2858326fd5d34fef40f210d/Screenshot%202026-06-03%20200039.png)
+![image](https://github.com/prasadmagdum/My_Portfolio_React-New/blob/9209050b9ad5e3cd937d0cadbde1251454b4af48/Screenshot%202026-07-25%20145740.png)
