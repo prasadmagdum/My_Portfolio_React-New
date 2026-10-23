@@ -31,13 +31,7 @@ import { TbApi } from "react-icons/tb";
 
 function Technologies() {
   const skills = [
-    // Frontend
-    { name: "React JS", icon: <FaReact /> },
-    { name: "JavaScript", icon: <FaJs /> },
-    { name: "HTML5", icon: <FaHtml5 /> },
-    { name: "CSS3", icon: <FaCss3Alt /> },
-
-    // Backend
+     // Backend
     { name: "Python", icon: <FaPython /> },
     { name: "Django REST Framework", icon: <SiDjango /> },
     { name: "Core Java", icon: <FaJava /> },
@@ -63,6 +57,12 @@ function Technologies() {
     { name: "TensorFlow", icon: <SiTensorflow /> },
     { name: "Keras", icon: <SiKeras /> },
     { name: "Scikit-learn", icon: <SiScikitlearn /> },
+
+     // Frontend
+    { name: "React JS", icon: <FaReact /> },
+    { name: "JavaScript", icon: <FaJs /> },
+    { name: "HTML5", icon: <FaHtml5 /> },
+    { name: "CSS3", icon: <FaCss3Alt /> },
   ];
 
   return (

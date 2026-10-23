@@ -1,39 +1,43 @@
+
 import React from "react";
 import "./Projects.scss";
 import { MdWork } from "react-icons/md";
 import Rentora from "../../Static/Images/Rentora.jpg";
 import Needo from "../../Static/Images/Needo.jpg";
-import chatapp from "../../Static/Images/chatapp.jpg";
-import milk from "../../Static/Images/milk.jpg";
 
 function Projects() {
   const works = [
     {
       title: "Rentora",
       image: Rentora,
-      desc: "Rentora-Car Rental Management Platform",
+      desc: "Rentora - Car Rental Management Platform",
       live: "https://rentora-cars-jd2r.vercel.app/",
       github: "https://github.com/prasadmagdum/rentora",
     },
     {
       title: "Needo",
-       image:Needo,
-      desc: "Needo is a donation platform that connects donors with NGOs and people in need",
+      image: Needo,
+      desc:
+        "A donation platform connecting donors with NGOs and people in need.",
       live: "https://needo-helping-those-in-need.netlify.app/",
       github:
         "https://github.com/prasadmagdum/Needo-Helping-Those-in-Need.git",
     },
     {
-      title: "Chat App using Socket Programming",
-       image:chatapp,
-      desc: "A real-time chat application",
+      title: "CareerAI",
+      image:
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFQmK03r-71R9_lBh-cgH14l79MV5VgSOHyzH4Z_DXLvoDIMqffu_ycoFW&s=10",
+      desc:
+        "An AI-powered career platform featuring intelligent resume analysis, job matching, and interview preparation.",
       github:
-        "https://github.com/prasadmagdum/-Chat_app_using_socket_programming_in_Python.git",
+        "https://github.com/prasadmagdum/CareerAI-Intelligent-Resume-Analyzer-Job-Matching-Platform-.git",
     },
     {
       title: "Milk Products Website",
-       image:milk,
-      desc: "Showcasing milk and dairy products with a clean UI.",
+      image:
+        "https://themewagon.com/wp-content/uploads/2022/10/milky.png",
+      desc:
+        "A dairy products website showcasing milk and dairy products with a clean, user-friendly UI.",
       github:
         "https://github.com/prasadmagdum/Milk-Products-site.git",
     },
@@ -46,9 +50,16 @@ function Projects() {
       </div>
 
       <div className="projects-container">
-        {works.map((work, index) => (
-          <div className="card" key={index}>
-            {work.image && <img src={work.image} alt={work.title} />}
+        {works.map((work) => (
+          <div className="card" key={work.title}>
+            <img
+              src={work.image}
+              alt={work.title}
+              loading="lazy"
+              onError={(e) => {
+                e.currentTarget.style.display = "none";
+              }}
+            />
 
             <div className="overlay">
               <h3>{work.title}</h3>
@@ -59,7 +70,7 @@ function Projects() {
                   <a
                     href={work.live}
                     target="_blank"
-                    rel="noreferrer"
+                    rel="noopener noreferrer"
                     className="btn"
                   >
                     Live Demo
@@ -69,7 +80,7 @@ function Projects() {
                 <a
                   href={work.github}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="btn secondary"
                 >
                   GitHub
