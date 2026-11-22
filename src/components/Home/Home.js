@@ -14,7 +14,7 @@ function Home() {
 
         <p>
           Computer Science graduate specializing in AI & Machine Learning,
-          seeking an entry-level Developer & AI Engineer role to apply
+          seeking an entry-level Developer & AI & ML Engineer role to apply
           hands-on experience building REST APIs and full-stack web
           applications.
         </p>
