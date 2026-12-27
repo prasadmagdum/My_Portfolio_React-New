@@ -41,12 +41,6 @@ function Technologies() {
     // Programming Concepts
     { name: "Object-Oriented Programming", icon: <FaCode /> },
 
-    // Tools
-    { name: "Git", icon: <FaGitAlt /> },
-    { name: "GitHub", icon: <FaGithub /> },
-    { name: "VS Code", icon: <SiVisualstudiocode /> },
-    { name: "Postman", icon: <SiPostman /> },
-    { name: "Thunder Client", icon: <TbApi /> },
 
     // AI & ML
     { name: "Artificial Intelligence", icon: <FaBrain /> },
@@ -54,9 +48,18 @@ function Technologies() {
     { name: "Generative AI & LLMs", icon: <FaRobot /> },
     { name: "NumPy", icon: <SiNumpy /> },
     { name: "Pandas", icon: <SiPandas /> },
+    { name: "Natural Language Processing", icon: <FaBrain /> },
     { name: "TensorFlow", icon: <SiTensorflow /> },
     { name: "Keras", icon: <SiKeras /> },
     { name: "Scikit-learn", icon: <SiScikitlearn /> },
+
+
+    // Tools
+    { name: "Git", icon: <FaGitAlt /> },
+    { name: "GitHub", icon: <FaGithub /> },
+    { name: "VS Code", icon: <SiVisualstudiocode /> },
+    { name: "Postman", icon: <SiPostman /> },
+    { name: "Thunder Client", icon: <TbApi /> },
 
      // Frontend
     { name: "React JS", icon: <FaReact /> },

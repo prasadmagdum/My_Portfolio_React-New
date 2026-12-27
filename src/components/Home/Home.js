@@ -11,31 +11,29 @@ function Home() {
 
       <div className="profile-info">
         <h3>Hi, I’m Prasad Magdum</h3>
+        <h4>AI & ML Engineer | Python Developer | Software Developer</h4>
 
         <p>
-          Computer Science graduate specializing in AI & Machine Learning,
-          seeking an entry-level Developer & AI & ML Engineer role to apply
-          hands-on experience building REST APIs and full-stack web
-          applications.
+          I’m a Computer Science graduate specializing in AI and Machine Learning,
+          with hands-on experience building REST APIs with Python and Django.
+          I’m looking for an entry-level role in AI/ML, Python or software
+          development.
         </p>
 
         <p>
-          Comfortable across backend, frontend, and full-stack work, with
-          strong CS fundamentals and an AI/ML foundation. Eager to learn fast,
-          ship reliable software, and grow into a well-rounded engineer.
+          I also work with Generative AI tools, including LLMs, RAG and LangChain,
+          and I’m comfortable with React.js and Core Java. Strong CS fundamentals
+          and database knowledge help me contribute across backend and frontend.
         </p>
 
         <p>
-          I enjoy solving problems through code — hands-on across Python,
-          Django, React.js, and Core Java, with a working knowledge of
-          databases and API development, and a growing foundation in AI/ML.
+          I enjoy solving problems through code, learning fast and shipping reliable software.
         </p>
 
         <p>
-          Outside of coding, you'll find me watching cricket, sketching, or
-          traveling — all of which keep me creative. I’m a big fan of Rohit
-          Sharma — my idol, whose calm mindset, leadership, and dedication
-          inspire me.
+          Outside of coding, I enjoy watching cricket, sketching and traveling, all
+          of which keep me creative. Rohit Sharma is my idol, and his calm mindset,
+          leadership and dedication inspire me.
         </p>
       </div>
     </div>
